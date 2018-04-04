@@ -10,5 +10,9 @@
   - name of the class
   - attributes
   - operations
-- visibility
-  - `+`: public, `-`: private
+- attributes: represent the __state__ of an object
+  - inline attribute: [visibility symbol] [name]: [type]
+  - associated attribute
+- visibility symbol
+  - `+`: public, `-`: private, `#`: protected
+
