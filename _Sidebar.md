@@ -1,4 +1,4 @@
 **Wiki**
 
 * [Unix Commands](https://github.com/ayaohsu/Personal-Resources/wiki/Linux-Cheapsheet)
-* [UML Diagrams](https://github.com/ayaohsu/Personal-Resources/wiki/UML)
+* [UML Class Diagrams](https://github.com/ayaohsu/Personal-Resources/wiki/UML-Class-Diagram)
