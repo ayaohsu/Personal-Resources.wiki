@@ -34,3 +34,8 @@
    - Definition: When one class __is__ a type of another class
    - A `BlogEntry` and a `WikiPage` are both types of `Article`
    - Good rule of thumb to use generalization is to used only when a class really is a more specialized type of another class and not just as a convenience to support reuse
+- Association name (|> filled arrow) 
+  - Optional; more detailed description about the association relationships
+  - Example: `Professor` writes the `Book`s; "write" can be presented as the association name near the association path
+  - There can be more than one relationship between two classes. Use this to represent the different relationships
+  - `Employee` ___ `Address`: permanent address or temporary address
