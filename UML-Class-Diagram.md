@@ -15,4 +15,22 @@
   - associated attribute
 - visibility symbol
   - `+`: public, `-`: private, `#`: protected
-
+### Relationships
+- (Strongest) Inheritance, Composition, Aggregation, Association, Dependency (Weakest)
+- Dependency (<--- dashed arrow) 
+  - Definition: When objects of one class __work briefly with__ objects of another class\
+  - Example: The web `UserInterface` depends on the `BlogEntry` (can have the function `renderBlogEntry(BlogEntry entry)`)
+- Association (____ simple connecting line)
+  - Definition: when objects of one class __work with__ objects of another class for some prolonged amount of time
+  - Example: The `BlogAccount` is associated with zero or more `BlogEntry`s
+- Aggregation(<>____ empty diamond arrow)
+  - Definition: when one class __owns but shares__ a reference to objects of another class
+  - Example: An author owns  but may share one or many `BlogAccount`s with other authors
+- Composition (<|>____ filled diamond arrow)
+  - Definition: when one class __contains__ object of another class
+  - Example: A `BlogAccount` is made up of an `Introduction` and a `MainBody`
+  - You are modeling the internal parts that make up a class
+- Inheritance (<|____ empty arrow), or generalization
+   - Definition: When one class __is__ a type of another class
+   - A `BlogEntry` and a `WikiPage` are both types of `Article`
+   - Good rule of thumb to use generalization is to used only when a class really is a more specialized type of another class and not just as a convenience to support reuse
