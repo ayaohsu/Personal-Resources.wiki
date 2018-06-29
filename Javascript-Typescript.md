@@ -50,7 +50,7 @@ function multiply(multiplier, ...theArgs) {
 let dateFields = [1989, 6, 7];
 let date = new Date(...dateFields);
 ```
-**Regular Experssions**
+### Regular Experssions
 - Patterns used to match charater combinations in strings
 ```
 let re0 = /abc/;
