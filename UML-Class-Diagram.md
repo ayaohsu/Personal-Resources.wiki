@@ -39,3 +39,6 @@
   - Example: `Professor` writes the `Book`s; "write" can be presented as the association name near the association path
   - There can be more than one relationship between two classes. Use this to represent the different relationships
   - `Employee` ___ `Address`: permanent address or temporary address
+
+### References
+https://www.uml-diagrams.org/class-reference.html
