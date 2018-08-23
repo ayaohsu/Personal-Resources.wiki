@@ -15,6 +15,8 @@ Often times, institutional investors use an ATS to find counterparties for trans
 
 Read more: Alternative Trading System (ATS) https://www.investopedia.com/terms/a/alternative-trading-system.asp#ixzz56ccG9cL2 
 
+Status: Alternative trading systems
+
 ECN
 - Clients submit their orders via an electronic network
 - LOB is visible to all ECN clients (usually anonymous)
