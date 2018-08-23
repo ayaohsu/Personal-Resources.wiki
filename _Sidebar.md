@@ -6,3 +6,4 @@
 * [Front-End Resource](https://github.com/ayaohsu/Personal-Resources/wiki/Front-End-Resource)
 * [Bloomberg Javascript](https://github.com/ayaohsu/Personal-Resources/wiki/Bloomberg-Javascript-Fundamentals)
 * [Git Knowledge](https://github.com/ayaohsu/Personal-Resources/wiki/Git-Knowledge)
+* [Trading Domain Chap 1](https://github.com/ayaohsu/Personal-Resources/wiki/Financial-Markets-And-Trading:-Chap-1-Traders,-Orders,-Systems)
