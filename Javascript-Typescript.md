@@ -82,6 +82,8 @@ let object = {
   [key]: 1,
   "two": 2
 }
+
+// obj.one = 1, obj.two = 2
 ```
 
 
