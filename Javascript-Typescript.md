@@ -74,3 +74,14 @@ let re1 = new RegExp('abc', i);
 let found = re0.test('abbbc');  // this should return false
 ```
 
+### Object Literal for ES6
+- Object keys can be dynamically assigned in ES6 by placing an expression in [ square brackets ]. 
+```
+const key = "one";
+let object = {
+  [key]: 1,
+  "two": 2
+}
+```
+
+
