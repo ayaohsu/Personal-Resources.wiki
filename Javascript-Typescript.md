@@ -1,6 +1,6 @@
 ### Enumeration
 - `enum`, with no exception, is an object in javascript
-- `enum Side { Buy, Side }` is an object of:
+- `enum Side { BUY, SELL}` is an object of:
 ```
 {
     BUY: 0,
