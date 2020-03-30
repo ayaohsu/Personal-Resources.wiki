@@ -86,4 +86,6 @@ let object = {
 // obj.one = 1, obj.two = 2
 ```
 
+### Understanding "this"
+https://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it/  
 
