@@ -1,0 +1,39 @@
+## List
+```
+myList.remove("cherry")
+del myList[2] ---> delete the item at index 2
+myList.pop()
+myList.pop(5) --> pop the item at index 5
+myList = [0] *5
+myList.count(3)
+```
+
+## Tuple
+```
+myTuple = (1, 5, 10, 15)
+```
+faster to initialize and smaller since Python has some optimization
+
+
+## Dictionary
+```
+myDict = dict(name="Yao",age=33)
+del mydict["age"]
+mydict.popitem() ---> remove the last inserted item
+mydict.keys(), mydict.values() ---> view object of keys/values
+mydict.update(mydict2)  ---> overwrite mydict if exists
+```
+We can use 'hashable type' as key, such as a tuple, but not a list
+
+## Tool
+
+### get time and space
+```
+sys.getsizeof()
+timeit.timeit()
+```
+### hashable type
+
+All immutable types are hashable, but not all hashable types are immutable
+Because hash value for immutable types would not change, so it is hashable
+For mutable but hashable, we can make it work by defining equality function
