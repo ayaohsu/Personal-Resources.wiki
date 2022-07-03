@@ -10,3 +10,4 @@
 * [Trading Domain Chap 2](https://github.com/ayaohsu/Personal-Resources/wiki/Financial-Markets-And-Trading:-Chapter-2.-Modern-Financial-Markets)
 * [Concurrency](https://github.com/ayaohsu/Personal-Resources/wiki/Concurrency)
 * [Commodity Futures](https://github.com/ayaohsu/Personal-Resources/wiki/Commodity-Future)
+* [Python Notes](https://github.com/ayaohsu/Personal-Resources/wiki/Python-Notes)
