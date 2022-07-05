@@ -2,9 +2,9 @@
 ## List
 ```
 myList.remove("cherry")
-del myList[2] # delete the item at index 2
+del myList[2]    # delete the item at index 2
 myList.pop()
-myList.pop(5) # pop the item at index 5
+myList.pop(5)    # pop the item at index 5
 myList = [0] *5
 myList.count(3)
 ```
@@ -20,11 +20,20 @@ faster to initialize and smaller since Python has some optimization
 ```
 myDict = dict(name="Yao",age=33)
 del mydict["age"]
-mydict.popitem() # remove the last inserted item
-mydict.keys(), mydict.values() # view object of keys/values
-mydict.update(mydict2)  # overwrite mydict if exists
+mydict.popitem()    # remove the last inserted item
+mydict.keys(), mydict.values()    # view object of keys/values
+mydict.update(mydict2)    # overwrite mydict if exists
 ```
 We can use 'hashable type' as key, such as a tuple, but not a list
+
+## Set
+```
+myset.discard('a')    # will not throw an error if element does not exist
+myset.remove('a')     # will throw an error
+set1.union(set2)      # can calculate operations such as union, intersection, difference
+set1.issubset(set2)
+myset = frozenset([1,2,3])    #immutable set
+```
 
 ## hashable type
 
