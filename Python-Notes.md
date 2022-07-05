@@ -83,7 +83,7 @@ d.append(1)    # 1
 d.appendleft(3)    # 3, 1
 d.pop()   # pops 1
 d.popleft()    # pops 3
-d.rotate()   
+d.rotate(1)    # rotate all elements one place to the right   
 ```
 
 ## Tool
