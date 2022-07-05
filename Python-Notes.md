@@ -46,6 +46,12 @@ For mutable but hashable, we can make it work by defining equality function
 myStr = """Hello 
 World"""
 myStr[1:4]   # substring
+'ell' in 'hello'    # check substring
+mystr.find('c')    # find index of substring/character  
+mystr = mystr.strip()    # strip the heading and trailing whitespaces
+myStr.upper()
+myList = myStr.split()
+myStr = ' '.join(myList)
 ```
 Python strings are immutable (so as integers, doubles, etc.)  
 
