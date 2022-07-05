@@ -86,6 +86,19 @@ d.popleft()    # pops 3
 d.rotate(1)    # rotate all elements one place to the right   
 ```
 
+## Concepts
+
+### itertools   
+
+Itertools provide fast, memory efficient functions used for iterations (in for loops) 
+
+```
+for i in count(10)    # infinite iterators
+for i in cycle(myList)
+accumulate(myList)   # return an itertool object of element accumulate list of myList
+permutations(myList,2)   # permutation of all elements with length of 2
+```
+
 ## Tool
 
 ### get time and space
