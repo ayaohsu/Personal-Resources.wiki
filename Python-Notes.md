@@ -41,6 +41,14 @@ All immutable types are hashable, but not all hashable types are immutable
 Because hash value for immutable types would not change, so it is hashable
 For mutable but hashable, we can make it work by defining equality function
 
+## String
+```
+myStr = """Hello 
+World"""
+myStr[1:4]   # substring
+```
+Python strings are immutable (so as integers, doubles, etc.)  
+
 ## Tool
 
 ### get time and space
