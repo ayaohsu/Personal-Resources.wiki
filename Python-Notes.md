@@ -59,6 +59,33 @@ text = f"For only {price:,} dollars!"    # f-string
 Python strings are immutable (so as integers, doubles, etc.)  
 Using f-string is faster than format, since it is literal computed on the run time, whereas format requires a function call (and potentially needs to create extra strings)  
 
+### Counter
+```
+my_counter = Counter("aaaaabbbc")    # A counter dictionary of character -> occurrences  
+my_counter.most_common()    # [ ('a':5) ]; will return a list of tuples
+```
+
+### Name Tuple
+```
+Point = namedtuple('Point', ['x','y'])
+pt = Point(1,-4)
+print(pt.x, pt.y)
+```
+
+### OrderedDict
+Just like a regular dict, but it remembers the order that it was inserted  
+
+### Deque
+```
+from collections import deque
+d = deque()
+d.append(1)    # 1
+d.appendleft(3)    # 3, 1
+d.pop()   # pops 1
+d.popleft()    # pops 3
+d.rotate()   
+```
+
 ## Tool
 
 ### get time and space
