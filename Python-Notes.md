@@ -1,9 +1,10 @@
+# Data Structure
 ## List
 ```
 myList.remove("cherry")
-del myList[2] ---> delete the item at index 2
+del myList[2] # delete the item at index 2
 myList.pop()
-myList.pop(5) --> pop the item at index 5
+myList.pop(5) # pop the item at index 5
 myList = [0] *5
 myList.count(3)
 ```
@@ -19,11 +20,17 @@ faster to initialize and smaller since Python has some optimization
 ```
 myDict = dict(name="Yao",age=33)
 del mydict["age"]
-mydict.popitem() ---> remove the last inserted item
-mydict.keys(), mydict.values() ---> view object of keys/values
-mydict.update(mydict2)  ---> overwrite mydict if exists
+mydict.popitem() # remove the last inserted item
+mydict.keys(), mydict.values() # view object of keys/values
+mydict.update(mydict2)  # overwrite mydict if exists
 ```
 We can use 'hashable type' as key, such as a tuple, but not a list
+
+## hashable type
+
+All immutable types are hashable, but not all hashable types are immutable
+Because hash value for immutable types would not change, so it is hashable
+For mutable but hashable, we can make it work by defining equality function
 
 ## Tool
 
@@ -32,8 +39,3 @@ We can use 'hashable type' as key, such as a tuple, but not a list
 sys.getsizeof()
 timeit.timeit()
 ```
-### hashable type
-
-All immutable types are hashable, but not all hashable types are immutable
-Because hash value for immutable types would not change, so it is hashable
-For mutable but hashable, we can make it work by defining equality function
