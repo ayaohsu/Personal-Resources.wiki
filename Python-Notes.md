@@ -52,6 +52,8 @@ mystr = mystr.strip()    # strip the heading and trailing whitespaces
 myStr.upper()
 myList = myStr.split()
 myStr = ' '.join(myList)
+
+text = "For only {price:,} dollars!".format(price = 123456)    # string format (<var name>: <format>)
 ```
 Python strings are immutable (so as integers, doubles, etc.)  
 
