@@ -99,6 +99,17 @@ accumulate(myList)   # return an itertool object of element accumulate list of m
 permutations(myList,2)   # permutation of all elements with length of 2
 ```
 
+### Lambda
+
+```
+add10 = lambda x: x + 10
+
+a = [1,2,3,4,5]
+b = map(lambda x: x * 2, a)
+```
+
+Usage: you need a simple function and it's only used once. Or you need to pass the function as an argument to another function  
+
 ## Tool
 
 ### get time and space
