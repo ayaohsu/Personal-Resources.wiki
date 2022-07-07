@@ -130,3 +130,10 @@ Three kinds of modules:
 Syntax: 
 import <module-name>  ---> still need module name to access objects in the module  
 from <module-name> import <objects>  ---> you can call objects directly (in the global symbol table); only the objects are imported (not the module)   
+
+Packages  
+This allows for a hierarchical structuring of the module namespace using dot notation, to avoid module name collisions. To create a package, you need to use a directory to contain the modules with an __init__.py file  
+
+Syntax:  
+import pkg.mod1, pkg.mod2  
+from pkg.mod1 import foo     
