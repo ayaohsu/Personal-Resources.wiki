@@ -137,3 +137,13 @@ This allows for a hierarchical structuring of the module namespace using dot not
 Syntax:  
 import pkg.mod1, pkg.mod2  
 from pkg.mod1 import foo     
+
+### Random
+
+```
+import random
+a = random.uniform(1,10)    # 5.3281649 for example
+b = random.randint(1,10)    # random int between 1 to 10   
+a = random.choice(myList)    # pick a random element  
+random.shuffle(myList)    # shuffle and modify myList
+```
