@@ -117,3 +117,15 @@ Usage: you need a simple function and it's only used once. Or you need to pass t
 sys.getsizeof()
 timeit.timeit()
 ```
+
+### Modules & Packages
+
+Modular programming: breaking a large, unwieldy programming task into small, separate subtasks.  
+
+Three kinds of modules:  
+1. A module can be written in Python itself  
+2. A module can be written in C and loaded dynamically at run-time  
+3. A built-in module contained in the interpreter  
+Syntax: 
+import <module-name>  ---> still need module name to access objects in the module  
+from <module-name> import <objects>  ---> you can call objects directly (in the global symbol table); only the objects are imported (not the module)   
