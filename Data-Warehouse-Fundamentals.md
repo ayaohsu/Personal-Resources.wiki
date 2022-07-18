@@ -18,3 +18,10 @@ Data warehouse is built upon RDBMS. Whereas data lake is built upon big data env
 1. Volume: data lake contains much more volume  
 2. Velocity: data lake supports more rapidly data intake  
 3. Variety: data warehouse supports structured data, but big data supports both structure/unstructured data   
+
+### Data Warehousing vs Data Virtualization  
+Data virtualization is essentially read-only distributed DBMS. It is **in-place data access**, unlike data warehouse.   
+
+### End-to-End DW Environment  
+data sources ---> ETL (Extract/Transform/Load) ---> data warehouse  ---> ETL ---> Data Marts   
+Suppliers -> Wholesaler -> Retailers 
