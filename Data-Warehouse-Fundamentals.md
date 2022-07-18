@@ -24,4 +24,30 @@ Data virtualization is essentially read-only distributed DBMS. It is **in-place 
 
 ### End-to-End DW Environment  
 data sources ---> ETL (Extract/Transform/Load) ---> data warehouse  ---> ETL ---> Data Marts   
-Suppliers -> Wholesaler -> Retailers 
+Suppliers -> Wholesaler -> Retailers  
+
+## Data Warehousing Architecture  
+### Centralized Data Warehouse  
+- Single database  
+- One stop shopping    
+One challenge is the high cross-org cooperation, high data governance for such a highly centralized architecture.   
+
+### Component-Based Data Warehouse  
+- Decomposition  
+- Mix-and-match technology  
+- Bolt together components  
+- Overcome org. challenges  
+Challenges: often inconsistent data, difficult to cross-integrate  
+
+### "Cube"  
+Cube = Multidimensional database (MDBMS)  
+
+### Operational Data Store  
+ODS integrates data from multiple sources, but its emphasis is on **current** operational data, and it's often real-time source.  
+"Tell me what is happening right now"  
+Strategical decision making vs operational decision making  
+Two options: parallel ETL pipeline or treat ODS as a stage (and feed to DW)  
+However, this is less popular now since current DWs are faster, and we have data lake  
+
+### Best Value
+Business Intelligence + {Data Warehousing and/or Data Lakes and/or Data Virtualization and/or Operational Data Store} = BEST VALUE  
