@@ -51,3 +51,9 @@ However, this is less popular now since current DWs are faster, and we have data
 
 ### Best Value
 Business Intelligence + {Data Warehousing and/or Data Lakes and/or Data Virtualization and/or Operational Data Store} = BEST VALUE  
+
+### Staging Layer
+1. Staging Layer: The Extraction part (1 to 1 mapping from the source)   
+  - Non-persistent: empty -> extract -> load (to UAL) -> empty  
+  - Persistent: Data is not cleaned up after loading to UAL  
+2. User Access Layer  
