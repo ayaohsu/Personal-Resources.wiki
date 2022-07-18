@@ -14,8 +14,7 @@ So the database is the **platform** and the data warehouse is the **usage**. Dat
 2. One stop shopping (since data is scattered all over the place) 
 
 ### Data Warehouse vs Data Lake  
-Data warehouse is built upon RDBMS. Whereas data lake is built upon big data environment.  
+Data warehouse is built upon RDBMS. Whereas data lake is built upon big data environment. Some people think data lakes as next generation data warehouse.   
 1. Volume: data lake contains much more volume  
 2. Velocity: data lake supports more rapidly data intake  
-3. Variety: data warehouse supports structured data, but big data supports both structure/unstructured data  
-Some people think data lakes as next generation data warehouse.   
+3. Variety: data warehouse supports structured data, but big data supports both structure/unstructured data   
