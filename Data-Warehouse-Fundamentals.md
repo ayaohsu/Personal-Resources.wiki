@@ -57,3 +57,57 @@ Business Intelligence + {Data Warehousing and/or Data Lakes and/or Data Virtuali
   - Non-persistent: empty -> extract -> load (to UAL) -> empty  
   - Persistent: Data is not cleaned up after loading to UAL  
 2. User Access Layer  
+
+## Bring Data Into Your Data Warehouse  
+**Extract:**  
+- Quickly pull data from source applications  
+- Traditionally done in "batches"  
+- Raw data  
+- Land in staging layer  
+
+**Transform:**  
+- Apples to apples  
+- Prepare for __uniform data__ in user access layer  
+- Can be very complex  
+
+**Load:**  
+- Store uniform data in user access layer  
+
+Challenges: significant business analysis/data modeling BEFORE storing data  
+
+### ELT (compared with ETL)  
+- Blast data into big data environment  
+- Use big data environment computing power to transform when needed  
+
+### Initial Load ETL  
+- Normally one time only, right before the data warehouse goes live  
+- Bring in all relevant data necessary for BI and analytics  
+  - data definitely needed for BI and analytics  
+  - data probably needed for BI and analytics  
+  - historical data  
+
+### Incremental ETL  
+- Incrementally "refreshes" the data warehouse  
+- New data: employees, etc.  
+- Modified data: employee promotions, etc.  
+- Special handling for deleted data: customer drops from a subscription plan, etc.  
+
+Four major incremental ETL patterns:  
+- Append  
+- In-place update  
+- Complete replacement  
+- Rolling append  
+
+ETL today will use append and in-place update mostly  
+
+### Role of Data Transformation  
+- Uniformity  
+- Restructuring  
+
+Common data transformation models:  
+- Data value unification (ex: cm, ft -> cm)  
+- Data type and size unification (char(3) and char(20))  
+- De-duplication (ensure no double counting)  
+- Vertical slicing (dropping columns)  
+- Horizontal slicing (value-based row filtering)  
+- Correcting known errors (correcting invalid values)   
