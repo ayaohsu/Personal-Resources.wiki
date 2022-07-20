@@ -11,3 +11,5 @@
 * [Concurrency](https://github.com/ayaohsu/Personal-Resources/wiki/Concurrency)
 * [Commodity Futures](https://github.com/ayaohsu/Personal-Resources/wiki/Commodity-Future)
 * [Python Notes](https://github.com/ayaohsu/Personal-Resources/wiki/Python-Notes)
+* [Data Warehouse Fundamentals](https://github.com/ayaohsu/Personal-Resources/wiki/Data-Warehouse-Fundamentals)
+* [Data Warehouse Design](https://github.com/ayaohsu/Personal-Resources/wiki/Data-Warehouse-Design)
