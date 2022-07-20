@@ -40,3 +40,12 @@ Tuition bill and tuition payment cannot be put together (not simultaneously, dif
 Tuition billed amount and activities fees billed amount can be put together.  
 
 Primary key of a fact tables is **the combination of all foreign keys** relating back to dimension tables  
+
+## Slowly Changing Dimensions  
+Techniques to manage history within data warehouse  
+
+Three main policies for historical data  
+- Overwrite old data; no history retention (type 1) - overwrite  
+- Maintain unlimited history (type 2) - new row  
+- Maintain limited history (type 3) - new column  
+
