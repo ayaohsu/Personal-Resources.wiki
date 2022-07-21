@@ -50,3 +50,28 @@ Three main policies for historical data
 - Maintain limited history (type 3) - new column  
 
 It is not uncommon to mix multiple slowly changing dimension techniques within the same dimension. When type 1 and type 2 are both used in a dimension, sometimes a type 1 attribute change necessitates updating multiple dimension rows. --- Kimball "The Data Warehouse Toolkit"  
+
+## ETL Design
+
+### Best Practices  
+- All possible operational data from all sources --> __"Change Data Capture"__ --> New and modified data for DW  
+- Process dimension tables before fact tables  --> so the foreign keys exist before fact table process  
+- Opportunities for parallel processing  
+
+### Design decisions
+- SCD (type 1/2/3)  
+- Star/Snowflake schema  
+- Append/In-Place Update/Complete Replacement/Rolling Append  
+- Fact table type (transaction/periodic snapshots/accumulating snapshots/factless)  
+
+"Change Data Capture" techniques  
+- Transactional data timestamps  
+- Database logs  
+- Last resort: database scan-and-compare  
+
+Dimension Table Incremental ETL  
+Step 1: data preparation  
+Step 2: data transformation  
+Step 3: process new dimension rows  
+Step 4: process SCD type 1 changes  
+Step 5: process SCD type 2 changes  
