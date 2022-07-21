@@ -49,3 +49,4 @@ Three main policies for historical data
 - Maintain unlimited history (type 2) - new row  
 - Maintain limited history (type 3) - new column  
 
+It is not uncommon to mix multiple slowly changing dimension techniques within the same dimension. When type 1 and type 2 are both used in a dimension, sometimes a type 1 attribute change necessitates updating multiple dimension rows. --- Kimball "The Data Warehouse Toolkit"  
