@@ -13,3 +13,4 @@
 * [Python Notes](https://github.com/ayaohsu/Personal-Resources/wiki/Python-Notes)
 * [Data Warehouse Fundamentals](https://github.com/ayaohsu/Personal-Resources/wiki/Data-Warehouse-Fundamentals)
 * [Data Warehouse Design](https://github.com/ayaohsu/Personal-Resources/wiki/Data-Warehouse-Design)
+* [Airflow Notes](https://github.com/ayaohsu/Personal-Resources/wiki/Airflow-Notes)
