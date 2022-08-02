@@ -15,3 +15,14 @@ Actions will result in python data type, instead of RDD. If you want RDD, you wi
 ```
 wordCounts = words.map(lambda x: (x, 1)).reduceByKey(lambda x, y: x + y)
 ```
+
+### SparkSQL and DataFrames
+
+You can use SQL command across entire cluster to query massive data set that might be too large to run on a traditional vertically scaled database.  
+
+DataFrames:  
+- Contain Row objects  
+- Can run SQL queries  
+- Can have a schema (leading to more efficient storage)  
+- Read and write to JSON, Hive, parquet, csv...   
+- Communicates with JDBC/ODBC, Tableau  
