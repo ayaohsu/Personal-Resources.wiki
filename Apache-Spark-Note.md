@@ -9,3 +9,9 @@ Built around one main concept: Resilient Distributed Dataset
 
 **Lazy evaluation**: Nothing actually happens in your driver program until an action is called!  
 (Actions: collect, count, reduce, etc.)  
+
+Actions will result in python data type, instead of RDD. If you want RDD, you will have to remain in the transformation domain. For example, use the "hard way" to compute count by value:
+
+```
+wordCounts = words.map(lambda x: (x, 1)).reduceByKey(lambda x, y: x + y)
+```
