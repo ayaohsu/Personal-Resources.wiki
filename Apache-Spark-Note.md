@@ -35,4 +35,8 @@ EMR: run Spark on top of Hadoop YARN
 Steps:
 - Create key pair on EC2 and download it (.pem file)  
 - Use puttygen.exe and load the pem file. This will save as ppk file that putty can use (put in Auth in SSH section, in Putty)  
+- AWS console -> EMC -> create cluster 
+  - choose: Spark as application; 3 instances of m3.xlarge; EC2 key pair option 
+- After cluster created, click on Master public DNS -> use Putty to connect to it  
+- Open port 22 (for ssh) from security group (edit inbound rule)  
  
