@@ -26,3 +26,13 @@ DataFrames:
 - Can have a schema (leading to more efficient storage)  
 - Read and write to JSON, Hive, parquet, csv...   
 - Communicates with JDBC/ODBC, Tableau  
+
+### Spark on a cluster  
+Hadoop YARN: Hadoop's cluster manager  
+Easier to use AWS console to manage the cluster  
+EMR: run Spark on top of Hadoop YARN  
+
+Steps:
+- Create key pair on EC2 and download it (.pem file)  
+- Use puttygen.exe and load the pem file. This will save as ppk file that putty can use (put in Auth in SSH section, in Putty)  
+ 
