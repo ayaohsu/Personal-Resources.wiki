@@ -32,3 +32,6 @@ def test_str_length():
   result = str_len(testStr)   # Action
   assert result == 1          # Assert
 ``` 
+
+Practice:  
+Write a small bit of test, and then the associated production code, and then test, code, etc. Do not write all the tests or production code at once.  
