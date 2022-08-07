@@ -33,5 +33,17 @@ def test_str_length():
   assert result == 1          # Assert
 ``` 
 
-Practice:  
+Good practice:  
 Write a small bit of test, and then the associated production code, and then test, code, etc. Do not write all the tests or production code at once.  
+
+Benefits:  
+1. Gives you confidence to change the code.  
+2. Gives you immediate feedback.  
+3. Documents what the code is doing.  
+4. Drives good object oriented design.  
+
+Three phases:  
+- RED: Write a failing unit test  
+- GREEN: Write just enough production code to make that test pass  
+- REFACTOR: Refactor the unit test and the production code to make it clean  
+- Repeat the three phases until completed  
