@@ -47,3 +47,7 @@ Three phases:
 - GREEN: Write just enough production code to make that test pass  
 - REFACTOR: Refactor the unit test and the production code to make it clean  
 - Repeat the three phases until completed  
+
+### PyTest Overview
+PyTest provides the ability to create Tests, Test Modules, and Test Fixtures.  
+Tests: Python functions with "test" and the beginning of the function name.  
