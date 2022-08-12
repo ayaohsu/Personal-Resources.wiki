@@ -54,7 +54,7 @@ PyTest provides the ability to create Tests, Test Modules, and Test Fixtures.
 Tests Discovery:
 - Functions with "test" and the beginning of the function name.  
 - Classes with tests in them should have "Test" at the beginning of the class and not have an "__init__" method.  
-- Files should have name starting/ending with "test".  
+- Files should have name starting/ending with "test" and underscore.  
 
 Setup and Teardown:
 - setup_function(function_name), teardown_function(function_name)  
@@ -63,6 +63,35 @@ Setup and Teardown:
 
 Test Fixtures:  
 - Fixtures are functions, which will run before each test function to which it is applied.  
-It can be applied by 1. function argument or 2. pytest usefixtures decorator  
+It can be applied by 
+  1. function argument  
+  2. pytest usefixtures decorator    
+- Teardown: 
+  1. Use `yeild` keyword  
+  2. Use `request.addfinalizer`  
 
+Test fixtures scope:  
+- Function  
+- Class  
+- Module  
+- Session  
 
+You can pass in an optional `params` argument to run the test multiple times with each element as input in params  
+```
+@pytest.fixture(params=[1,2,3])
+def setup(request):
+    retVal = request.param
+    print("\nSetup! retVal = {}".format(retVal)
+    return retVal
+
+def test1(setup):
+    print("\setup = {}".format(setup))
+    assert True
+```
+test1 will be run three times with setup to be 1, 2, 3.  
+
+pytest provides approx function to assert approximate equivalency with default tolerance of 1e-6.  
+
+```
+from pytest import approx
+``` 
