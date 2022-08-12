@@ -62,7 +62,7 @@ Setup and Teardown:
 - setup_class(), teardown_class(): called once at the class level    
 
 Test Fixtures:  
-- Fixtures are functions, which will run before each test function to which it is applied. 
+- Fixtures are functions, which will run before each test function to which it is applied.  
 It can be applied by 1. function argument or 2. pytest usefixtures decorator  
 
 
