@@ -50,4 +50,19 @@ Three phases:
 
 ### PyTest Overview
 PyTest provides the ability to create Tests, Test Modules, and Test Fixtures.  
-Tests: Python functions with "test" and the beginning of the function name.  
+
+Tests Discovery:
+- Functions with "test" and the beginning of the function name.  
+- Classes with tests in them should have "Test" at the beginning of the class and not have an "__init__" method.  
+- Files should have name starting/ending with "test".  
+
+Setup and Teardown:
+- setup_function(function_name), teardown_function(function_name)  
+- setup_module(), teardown_module(): called once at the file/module level   
+- setup_class(), teardown_class(): called once at the class level    
+
+Test Fixtures:  
+- Fixtures are functions, which will run before each test function to which it is applied. 
+It can be applied by 1. function argument or 2. pytest usefixtures decorator  
+
+
