@@ -107,3 +107,12 @@ Test doubles are objects that are used in unit tests as replacements to the real
 Mocking Framework  
 - Easy to create any of these types of test doubles at runtime; much more efficient than implementing custom mock object  
 - unitest.mock  
+
+### Best Practices
+- Do the next simplest test case  
+- Use descriptive test names  
+- Keep test fast: Because you want the fast feedback  
+- Use code coverage tools  
+- Run your test randomly (to ensure no dependencies in your test cases)  
+- Use a static code analysis tool  
+- Test behavior rather than implementation  
