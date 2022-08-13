@@ -95,3 +95,15 @@ pytest provides approx function to assert approximate equivalency with default t
 ```
 from pytest import approx
 ``` 
+
+### Test Doubles
+Test doubles are objects that are used in unit tests as replacements to the real production system collaborators.  
+- Dummy: Objects that can be passed around as necessary but no implementation  
+- Fake: Objects with simplified functional implementation of a particular interface   
+- Stub: Implementations with canned answers  
+- Spies: Implementations that record the values that were passed in  
+- Mocks: Pre-programmed to expect specific calls  
+
+Mocking Framework  
+- Easy to create any of these types of test doubles at runtime; much more efficient than implementing custom mock object  
+- unitest.mock  
