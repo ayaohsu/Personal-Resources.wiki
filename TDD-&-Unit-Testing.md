@@ -97,7 +97,7 @@ from pytest import approx
 ``` 
 
 ### Test Doubles
-Test doubles are objects that are used in unit tests as replacements to the real production system collaborators.  
+Test doubles are objects that are used in unit tests as replacements to the real production system collaborators. This allows us to test in a controlled environment.    
 - Dummy: Objects that can be passed around as necessary but no implementation  
 - Fake: Objects with simplified functional implementation of a particular interface   
 - Stub: Implementations with canned answers  
