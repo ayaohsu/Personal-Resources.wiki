@@ -8,6 +8,12 @@ def logProcessor():
 def test_read_lines_log_file(logProcessor):
 ```
 ```
+# test if function raises exception as expected  
+with pytest.raises(ErrorDuringOffException):
+    logProcessor.readLinesFromLog(fake_file_path)
+    logProcessor.getErrorTimestamps()
+```
+```
 # skip a test case
 @pytest.mark.skip
 ```
