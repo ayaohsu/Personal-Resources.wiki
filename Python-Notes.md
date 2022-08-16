@@ -8,6 +8,9 @@ myList.pop(5)    # pop the item at index 5
 myList = [0] *5
 myList.count(3)
 ```
+```
+newlist = [x for x in fruits if x != "apple"]
+```
 
 ## Tuple
 ```
@@ -109,6 +112,11 @@ b = map(lambda x: x * 2, a)
 ```
 
 Usage: you need a simple function and it's only used once. Or you need to pass the function as an argument to another function  
+
+### Ternary operation
+```
+[on_true] if [expression] else [on_false]   
+```
 
 ## Tool
 
