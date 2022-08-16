@@ -116,3 +116,16 @@ Mocking Framework
 - Run your test randomly (to ensure no dependencies in your test cases)  
 - Use a static code analysis tool  
 - Test behavior rather than implementation  
+
+### Cheatsheet
+```
+# test fixture
+@pytest.fixture
+def logProcessor():
+    return LogProcessor()
+
+def test_read_lines_log_file(logProcessor):
+```
+```
+@pytest.mark.skip
+```
