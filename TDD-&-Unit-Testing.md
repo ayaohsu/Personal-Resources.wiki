@@ -1,6 +1,8 @@
 ### Cheatsheet
 ```
 # test fixture
+import pytest
+
 @pytest.fixture
 def logProcessor():
     return LogProcessor()
@@ -9,16 +11,22 @@ def test_read_lines_log_file(logProcessor):
 ```
 ```
 # test if function raises exception as expected  
+import pytest
+
 with pytest.raises(ErrorDuringOffException):
     logProcessor.readLinesFromLog(fake_file_path)
     logProcessor.getErrorTimestamps()
 ```
 ```
 # skip a test case
+import pytest
+
 @pytest.mark.skip
 ```
 ```
 # patch and mock_open
+from unittest.mock import mock_open, patch
+
 def test_read_lines_log_file(logProcessor):
     with patch('logparser.open', new=mock_open(read_data=fake_file_content)) as f:
         content = logProcessor.readLinesFromLog(fake_file_path)
