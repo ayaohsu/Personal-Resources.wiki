@@ -1,3 +1,22 @@
+### Cheatsheet
+```
+# test fixture
+@pytest.fixture
+def logProcessor():
+    return LogProcessor()
+
+def test_read_lines_log_file(logProcessor):
+```
+```
+@pytest.mark.skip
+```
+```
+def test_read_lines_log_file(logProcessor):
+    with patch('logparser.open', new=mock_open(read_data=fake_file_content)) as f:
+        content = logProcessor.readLinesFromLog(fake_file_path)
+        f.assert_called_once_with(fake_file_path, 'r')
+```
+
 ### Why TDD  
 Buggy software results:  
 - Slow down the new feature development  
@@ -117,15 +136,3 @@ Mocking Framework
 - Use a static code analysis tool  
 - Test behavior rather than implementation  
 
-### Cheatsheet
-```
-# test fixture
-@pytest.fixture
-def logProcessor():
-    return LogProcessor()
-
-def test_read_lines_log_file(logProcessor):
-```
-```
-@pytest.mark.skip
-```
