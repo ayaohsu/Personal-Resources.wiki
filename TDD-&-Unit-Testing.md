@@ -9,6 +9,11 @@ def logProcessor():
 
 def test_read_lines_log_file(logProcessor):
     # use logProcessor
+
+@pytest.fixture(autouse=True)
+def anotherFixture():
+    # automatically use this fixture for all  
+    pass
 ```
 ```
 # test if function raises exception as expected  
@@ -40,6 +45,22 @@ def test_read_lines_log_file(logProcessor):
 import pytest
 
 assert 0.1 + 0.2 == pytest.approx(0.3)
+```
+```
+# parametrization
+import pytest
+
+@pytest.mark.parametrize("maybe_palindrome, expected_result", [
+    ("", True),
+    ("a", True),
+    ("Bob", True),
+    ("Never odd or even", True),
+    ("Do geese see God?", True),
+    ("abc", False),
+    ("abab", False),
+])
+def test_is_palindrome(maybe_palindrome, expected_result):
+    assert is_palindrome(maybe_palindrome) == expected_result
 ```
 ```
 #command line arguments
