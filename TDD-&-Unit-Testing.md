@@ -8,6 +8,7 @@ def logProcessor():
     return LogProcessor()
 
 def test_read_lines_log_file(logProcessor):
+    # use logProcessor
 ```
 ```
 # test if function raises exception as expected  
@@ -22,6 +23,8 @@ with pytest.raises(ErrorDuringOffException):
 import pytest
 
 @pytest.mark.skip
+def test_something_but_skipped():
+    pass
 ```
 ```
 # patch and mock_open
@@ -35,7 +38,6 @@ def test_read_lines_log_file(logProcessor):
 ```
 # test approximate values
 import pytest
-
 
 assert 0.1 + 0.2 == pytest.approx(0.3)
 ```
