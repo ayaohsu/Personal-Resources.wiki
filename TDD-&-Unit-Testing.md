@@ -41,6 +41,15 @@ import pytest
 
 assert 0.1 + 0.2 == pytest.approx(0.3)
 ```
+```
+#command line arguments
+
+$ pytest -v                         # verbose output
+$ pytest -s                         # do not capture the stdout
+$ pytest test_1.py                  # only test the module
+$ pytest sub_directory/             # only test the sub directory
+$ pytest -k "test2 or test3"        # only conduct test cases of test2 and test3 
+```
 
 ### Why TDD  
 Buggy software results:  
