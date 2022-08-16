@@ -8,9 +8,11 @@ def logProcessor():
 def test_read_lines_log_file(logProcessor):
 ```
 ```
+# skip a test case
 @pytest.mark.skip
 ```
 ```
+# patch and mock_open
 def test_read_lines_log_file(logProcessor):
     with patch('logparser.open', new=mock_open(read_data=fake_file_content)) as f:
         content = logProcessor.readLinesFromLog(fake_file_path)
