@@ -32,6 +32,13 @@ def test_read_lines_log_file(logProcessor):
         content = logProcessor.readLinesFromLog(fake_file_path)
         f.assert_called_once_with(fake_file_path, 'r')
 ```
+```
+# test approximate values
+import pytest
+
+
+assert 0.1 + 0.2 == pytest.approx(0.3)
+```
 
 ### Why TDD  
 Buggy software results:  
