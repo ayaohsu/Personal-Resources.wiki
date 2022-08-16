@@ -49,6 +49,7 @@ $ pytest -s                         # do not capture the stdout
 $ pytest test_1.py                  # only test the module
 $ pytest sub_directory/             # only test the sub directory
 $ pytest -k "test2 or test3"        # only conduct test cases of test2 and test3 
+$ pytest -m "test1"                 # only test the marked test (@pytest.mark.test1)
 ```
 
 ### Why TDD  
