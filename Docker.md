@@ -15,3 +15,7 @@ Docker contains layers of components of an image. When you upgrade a version, on
 Image is the actual package. It is the app + services + scripts + config. It is an artifact that can be moved around.   
 Container is the actual process/environment when the application starts. When it starts, a container environment is created.  
 Basically it is running vs not-running.  
+
+### Container vs Virtual Machine
+They are both virtualization tools.  
+Containers virtualize the application layer, while VM virtualizes the kernal layer.  
