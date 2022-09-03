@@ -13,5 +13,5 @@ Docker contains layers of components of an image. When you upgrade a version, on
 
 ### Docker Image vs Docker Container  
 Image is the actual package. It is the app + services + scripts + config. It is an artifact that can be moved around.   
-Container is the actual process/environment when the application starts. When it starts, a container environment is created. 
+Container is the actual process/environment when the application starts. When it starts, a container environment is created.  
 Basically it is running vs not-running.  
