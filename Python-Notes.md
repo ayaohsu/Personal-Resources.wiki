@@ -61,8 +61,19 @@ myStr = ' '.join(myList)
 text = "For only {price:,} dollars!".format(price = 123456)    # string format (<var name>: <format>)
 text = f"For only {price:,} dollars!"    # f-string
 ```
+
 Python strings are immutable (so as integers, doubles, etc.)  
 Using f-string is faster than format, since it is literal computed on the run time, whereas format requires a function call (and potentially needs to create extra strings)  
+
+The **StringIO** module can be used to read and write strings in the memory buffer.  
+```
+from io import   
+str_io = StringIO()  
+strio.write('hello')  
+strio.write(' world')   
+strio.getvalue()  
+'hello world'  
+```
 
 ### Counter
 ```
