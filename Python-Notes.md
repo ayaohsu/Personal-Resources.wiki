@@ -7,6 +7,8 @@ myList.pop()
 myList.pop(5)    # pop the item at index 5
 myList = [0] *5
 myList.count(3)
+myList.remove(6)  # remove the first matching element  
+del myList[2]   # delete the element at index 2  
 ```
 ```
 newlist = [x for x in fruits if x != "apple"]
