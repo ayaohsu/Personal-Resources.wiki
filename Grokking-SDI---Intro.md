@@ -31,3 +31,5 @@ Weakest <----------> Strongest
 
 Eventual Consistency <-> Causal Consistency <-> Sequential Consistency <-> Strict Consistency
 ```
+
+Strict consistency guarantees that a read request to any replicas will get the latest write value.  
