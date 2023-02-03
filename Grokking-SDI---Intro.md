@@ -2,7 +2,9 @@ We should focus less on mechanics and more on trade-offs.
 
 **SDI Strategy**
 
+```
 Ask refining questions -> Handle the data -> Discuss the components -> Discuss trade-offs
+```
 
 1. Refining questions:  
 - Functional requirements: what clients need directly  
