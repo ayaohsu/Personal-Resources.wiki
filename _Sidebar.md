@@ -17,3 +17,4 @@
 * [Spark Notes](https://github.com/ayaohsu/Personal-Resources/wiki/Apache-Spark-Note)
 * [Unit test & TDD](https://github.com/ayaohsu/Personal-Resources/wiki/TDD-&-Unit-Testing)
 * [Container & Docker](https://github.com/ayaohsu/Personal-Resources/wiki/Docker)
+* [Grokking SDI - Intro](https://github.com/ayaohsu/Personal-Resources/wiki/Grokking-SDI---Intro)
