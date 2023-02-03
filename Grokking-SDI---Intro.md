@@ -1,0 +1,21 @@
+We should focus less on mechanics and more on trade-offs.
+
+**SDI Strategy**
+
+Ask refining questions -> Handle the data -> Discuss the components -> Discuss trade-offs
+
+1. Refining questions:  
+- Functional requirements: what clients need directly  
+- Non-functional requirements: what clients need indirectly  
+2. Handle the data:  
+- What's the size of the data right now & at what rate is the data expected to grow?  
+- How will the data be consumed?  
+- Is the data read-heavy or write-heavy?  
+- Strict consistency vs eventual consistency  
+- Durability target of the data  
+3. Components  
+- Front-end components, load balancers, caches, databases, firewalls, CDNs  
+4. Trade-offs  
+- Cost  
+- Performance  
+- Technical complexity  
