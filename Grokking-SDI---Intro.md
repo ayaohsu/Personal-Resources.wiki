@@ -1,6 +1,6 @@
 We should focus less on mechanics and more on trade-offs.
 
-**SDI Strategy**
+### SDI Strategy
 
 ```
 Ask refining questions -> Handle the data -> Discuss the components -> Discuss trade-offs
@@ -21,3 +21,13 @@ Ask refining questions -> Handle the data -> Discuss the components -> Discuss t
 - Cost  
 - Performance  
 - Technical complexity  
+
+### Consistency
+
+In distributed system, consistency means that each replica node has the same view of data at a given point of time.  
+
+```
+Weakest <----------> Strongest
+
+Eventual Consistency <-> Causal Consistency <-> Sequential Consistency <-> Strict Consistency
+```
