@@ -33,3 +33,17 @@ Eventual Consistency <-> Causal Consistency <-> Sequential Consistency <-> Stric
 ```
 
 Strict consistency guarantees that a read request to any replicas will get the latest write value.  
+
+
+### Non-functional System Characteristics
+
+- Availability   
+  - (Total time - time service was down) / Total time  
+- Reliability  
+  - Probability that the service will perform its functions for a specific time  
+  - mean time between failure = (total time - sum of downtime) / total number of failures  
+  - mean time to repair = total maintenance time / total number of repairs  
+- Scalability  
+  - The ability of a system to handle an increasing amount of workload without compromising performance   
+  - (data-intensive book) There should be a reasonable way to handle the growth   
+  - Workload: request workload or storage workload  
