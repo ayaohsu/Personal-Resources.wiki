@@ -47,3 +47,8 @@ Strict consistency guarantees that a read request to any replicas will get the l
   - The ability of a system to handle an increasing amount of workload without compromising performance   
   - (data-intensive book) There should be a reasonable way to handle the growth   
   - Workload: request workload or storage workload  
+- Maintainability  
+  - Many different people should be able to work on the app productively  
+    - Operability: Monitor the health of the system. Tracking down the cause of problems  
+    - Simplicity: "Is the system complex?"  
+    - Evolvability: Is it easy to add a new feature  
