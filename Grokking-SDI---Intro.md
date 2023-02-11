@@ -52,3 +52,25 @@ Strict consistency guarantees that a read request to any replicas will get the l
     - Operability: Monitor the health of the system. Tracking down the cause of problems  
     - Simplicity: "Is the system complex?"  
     - Evolvability: Is it easy to add a new feature  
+
+### Back-of-the-envelope Calculations  
+ 
+Web Server:         RAM Low | Processor High | Hard Drive Low |  
+Application Server: RAM High | Processor Medium | Hard Drive Medium |  
+Storage Server:     RAM Low  | Processor Medium | Hard Drive High  |  
+
+
+#### Numbers to remember  
+
+```
+# Latency
+L1 - L3 cache: 1 - 10 ns  
+Main memory reference: 100 ns
+Read 1 MB sequentially from memory: 9 μs
+Read 1 MB sequentially from SSD: 200 μs
+Read 1 MB sequentially from disk: 2 ms
+
+# Throughput  
+QPS handled by MySQL: 1000   
+QPS handled by key-value store: 10000  
+```
